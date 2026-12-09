@@ -17,6 +17,7 @@ const DownloadExampleButton = dtlib.DownloadExampleButton;
 
 const ScreenfullButton = dtlib.ScreenfullButton;
 const DemoToolbar = dtlib.DemoToolbar;
+const LevaToolbar = dtlib.LevaToolbar;
 const ComponentDocs = dtlib.ComponentDocs;
 
 const PropsPanel = dtlib.PropsPanel;
@@ -29,6 +30,14 @@ const CodePlaygroundRunner = dtlib.CodePlaygroundRunner;
 
 const SplitPane = dtlib.SplitPane;
 const DemoTabs = dtlib.DemoTabs;
+const LevaTabs = dtlib.LevaTabs;
 const DemoStage = dtlib.DemoStage;
+const LevaStage = dtlib.LevaStage;
 
-export { CodePlayground, CodePlaygroundDialog, CodePlaygroundEditor, CodePlaygroundRunner, ComponentDocs, DemoStage, DemoTabs, DemoToolbar, DownloadExampleButton, PropsPanel, PropsPlayground, ScreenfullButton, SplitPane, dtlib as default, dtlib };
+const LevaLayout = dtlib.LevaLayout;
+const LevaWorkbench = dtlib.LevaWorkbench;
+const LevaNavbar = dtlib.LevaNavbar;
+const LevaFooter = dtlib.LevaFooter;
+const LevaPage = dtlib.LevaPage;
+
+export { CodePlayground, CodePlaygroundDialog, CodePlaygroundEditor, CodePlaygroundRunner, ComponentDocs, DemoStage, DemoTabs, DemoToolbar, DownloadExampleButton, LevaFooter, LevaLayout, LevaNavbar, LevaPage, LevaStage, LevaTabs, LevaToolbar, LevaWorkbench, PropsPanel, PropsPlayground, ScreenfullButton, SplitPane, dtlib as default, dtlib };

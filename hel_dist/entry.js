@@ -21,6 +21,7 @@
 
 	const ScreenfullButton = dtlib.ScreenfullButton;
 	const DemoToolbar = dtlib.DemoToolbar;
+	const LevaToolbar = dtlib.LevaToolbar;
 	const ComponentDocs = dtlib.ComponentDocs;
 
 	const PropsPanel = dtlib.PropsPanel;
@@ -33,7 +34,15 @@
 
 	const SplitPane = dtlib.SplitPane;
 	const DemoTabs = dtlib.DemoTabs;
+	const LevaTabs = dtlib.LevaTabs;
 	const DemoStage = dtlib.DemoStage;
+	const LevaStage = dtlib.LevaStage;
+
+	const LevaLayout = dtlib.LevaLayout;
+	const LevaWorkbench = dtlib.LevaWorkbench;
+	const LevaNavbar = dtlib.LevaNavbar;
+	const LevaFooter = dtlib.LevaFooter;
+	const LevaPage = dtlib.LevaPage;
 
 	exports.CodePlayground = CodePlayground;
 	exports.CodePlaygroundDialog = CodePlaygroundDialog;
@@ -44,6 +53,14 @@
 	exports.DemoTabs = DemoTabs;
 	exports.DemoToolbar = DemoToolbar;
 	exports.DownloadExampleButton = DownloadExampleButton;
+	exports.LevaFooter = LevaFooter;
+	exports.LevaLayout = LevaLayout;
+	exports.LevaNavbar = LevaNavbar;
+	exports.LevaPage = LevaPage;
+	exports.LevaStage = LevaStage;
+	exports.LevaTabs = LevaTabs;
+	exports.LevaToolbar = LevaToolbar;
+	exports.LevaWorkbench = LevaWorkbench;
 	exports.PropsPanel = PropsPanel;
 	exports.PropsPlayground = PropsPlayground;
 	exports.ScreenfullButton = ScreenfullButton;
